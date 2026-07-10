@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bruce's 60th Celebration</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div id="particles"></div>
+
+
+<!-- Opening -->
+
+<section class="opening-screen">
+
+
+<div class="wax-seal">
+
+60
+
+</div>
+
+
+<h1>
+A Surprise Celebration Awaits
+</h1>
+
+
+<p>
+A special invitation has been prepared for you
+</p>
+
+
+<button id="openInvite">
+Open Invitation
+</button>
+
+
+</section>
+
+
+
+
+
+<!-- Invitation -->
+
+
+<main class="invitation hidden">
+
+
+<div class="gold-border">
+
+
+
+<p class="small-title">
+Please Join Us For
+</p>
+
+
+
+<h1>
+An Evening Of Celebration
+</h1>
+
+
+
+<div class="line"></div>
+
+
+
+<p>
+Honouring
+</p>
+
+
+<h2>
+Bruce
+</h2>
+
+
+<h3>
+Celebrating 60 Remarkable Years
+</h3>
+
+
+
+<div class="divider">
+✦ ✦ ✦
+</div>
+
+
+
+<p class="message">
+
+Join us for a memorable evening as we celebrate
+six decades of life, laughter, friendship and
+wonderful memories.
+
+</p>
+
+
+
+
+<div class="details">
+
+
+<div>
+
+<span>
+Date
+</span>
+
+<strong>
+Saturday<br>
+14 November 2026
+</strong>
+
+</div>
+
+
+
+<div>
+
+<span>
+Time
+</span>
+
+<strong>
+18:00
+</strong>
+
+</div>
+
+
+
+<div>
+
+<span>
+Venue
+</span>
+
+<strong>
+Faraday Pub & Grill<br>
+57 Faraday Blvd<br>
+Vanderbijlpark CW1
+</strong>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="notice">
+
+
+<h3>
+A Note For Our Guests
+</h3>
+
+
+<p>
+
+Food will be supplied for the evening.
+
+Drinks will be available at the venue and
+will be for each guest's own account.
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="surprise">
+
+🤫
+
+<p>
+This is a surprise celebration.
+Please help us keep it a secret.
+</p>
+
+</div>
+
+
+
+
+
+
+<div class="countdown">
+
+
+<h4>
+Counting Down To The Celebration
+</h4>
+
+
+<div class="timer">
+
+
+<div>
+<span id="days">00</span>
+Days
+</div>
+
+
+<div>
+<span id="hours">00</span>
+Hours
+</div>
+
+
+<div>
+<span id="minutes">00</span>
+Minutes
+</div>
+
+
+<div>
+<span id="seconds">00</span>
+Seconds
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<button class="rsvp-button" id="openRSVP">
+
+RSVP
+
+</button>
+
+
+
+<p class="deadline">
+
+Please RSVP by
+
+<strong>
+30 October 2026
+</strong>
+
+</p>
+
+
+
+</div>
+
+
+</main>
+
+
+
+
+
+
+
+<!-- RSVP -->
+
+
+<div class="rsvp-modal" id="rsvpModal">
+
+
+<div class="rsvp-box">
+
+
+<button class="close" id="closeRSVP">
+×
+</button>
+
+
+
+<h2>
+Your RSVP
+</h2>
+
+
+
+<form id="rsvpForm">
+
+
+<label>
+Full Name
+</label>
+
+<input id="name" type="text" required>
+
+
+
+
+<label>
+Will you attend?
+</label>
+
+
+<select id="attendance">
+
+
+<option>
+Yes, attending
+</option>
+
+
+<option>
+No, unable to attend
+</option>
+
+
+</select>
+
+
+
+
+<label>
+Number of Adults
+</label>
+
+
+<input 
+id="adults"
+type="number"
+min="0"
+value="1"
+>
+
+
+
+
+<label>
+Number of Children
+</label>
+
+
+<input
+id="children"
+type="number"
+min="0"
+value="0"
+>
+
+
+
+<button type="submit">
+
+Confirm RSVP
+
+</button>
+
+
+
+</form>
+
+
+
+
+<div id="thankYou" class="hidden">
+
+
+<h3>
+Thank You
+</h3>
+
+
+<p>
+Your RSVP has been received.
+We look forward to celebrating with you.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>

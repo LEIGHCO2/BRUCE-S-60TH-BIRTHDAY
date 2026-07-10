@@ -1,0 +1,587 @@
+/* ================================
+   BRUCE 60TH SURPRISE INVITATION
+   Luxury Black & Gold Theme
+================================ */
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background:
+    radial-gradient(circle at top, #222, #050505);
+
+    color: #ffffff;
+
+    font-family: 'Montserrat', sans-serif;
+
+    overflow-x: hidden;
+
+}
+
+
+/* PARTICLES */
+
+#particles {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+}
+
+
+
+/* OPENING SCREEN */
+
+
+.opening-screen {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+
+
+.opening-screen h1 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 50px;
+
+    color: #d4af37;
+
+    margin-top: 30px;
+
+}
+
+
+
+.opening-screen p {
+
+    margin: 20px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+/* GOLD SEAL */
+
+
+.wax-seal {
+
+    width: 130px;
+
+    height: 130px;
+
+    border-radius: 50%;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #f4d77b,
+    #b8860b
+    );
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    color:#111;
+
+    font-size:45px;
+
+    font-family:'Cormorant Garamond', serif;
+
+
+    box-shadow:
+
+    0 0 40px #d4af37;
+
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+@keyframes pulse {
+
+
+    50% {
+
+        transform:scale(1.08);
+
+    }
+
+
+}
+
+
+
+/* BUTTONS */
+
+
+button {
+
+    cursor:pointer;
+
+}
+
+
+
+.opening-screen button,
+.rsvp-button {
+
+
+    padding:15px 45px;
+
+
+    border:none;
+
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #f4d77b,
+    #b8860b
+    );
+
+
+    color:#111;
+
+
+    font-weight:bold;
+
+
+    letter-spacing:2px;
+
+
+}
+
+
+
+/* INVITATION */
+
+
+.invitation {
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+
+.hidden {
+
+    display:none;
+
+}
+
+
+
+.gold-border {
+
+
+    max-width:800px;
+
+    width:100%;
+
+    text-align:center;
+
+    padding:50px 30px;
+
+
+    background:
+
+    rgba(255,255,255,0.05);
+
+
+    border:
+
+    2px solid #d4af37;
+
+
+    box-shadow:
+
+    0 0 40px rgba(212,175,55,.3);
+
+
+}
+
+
+
+.small-title {
+
+
+    color:#d4af37;
+
+    letter-spacing:4px;
+
+}
+
+
+
+.gold-border h1 {
+
+
+    font-family:'Cormorant Garamond', serif;
+
+
+    font-size:60px;
+
+
+    margin:20px 0;
+
+
+}
+
+
+
+.gold-border h2 {
+
+
+    font-family:'Cormorant Garamond', serif;
+
+
+    color:#d4af37;
+
+
+    font-size:80px;
+
+
+}
+
+
+
+.gold-border h3 {
+
+
+    font-family:'Cormorant Garamond', serif;
+
+
+    font-size:30px;
+
+
+    font-weight:400;
+
+
+}
+
+
+
+.message {
+
+
+    margin:30px 0;
+
+    line-height:2;
+
+}
+
+
+
+.divider {
+
+
+    color:#d4af37;
+
+    font-size:30px;
+
+    margin:20px;
+
+}
+
+
+
+
+/* DETAILS */
+
+
+.details {
+
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+
+    margin:40px 0;
+
+
+}
+
+
+
+.details span {
+
+
+    color:#d4af37;
+
+    display:block;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+/* SURPRISE */
+
+
+.surprise {
+
+
+    border-top:1px solid #d4af37;
+
+    border-bottom:1px solid #d4af37;
+
+    padding:20px;
+
+}
+
+
+
+/* COUNTDOWN */
+
+
+.timer {
+
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin:20px;
+
+
+}
+
+
+
+.timer div {
+
+
+    border:1px solid #d4af37;
+
+    padding:15px;
+
+}
+
+
+
+.timer span {
+
+
+    display:block;
+
+    font-size:30px;
+
+    color:#d4af37;
+
+
+}
+
+
+
+/* RSVP MODAL */
+
+
+.rsvp-modal {
+
+
+    position:fixed;
+
+    inset:0;
+
+
+    background:
+
+    rgba(0,0,0,.85);
+
+
+    display:none;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    padding:20px;
+
+
+}
+
+
+
+.rsvp-box {
+
+
+    background:#111;
+
+
+    border:2px solid #d4af37;
+
+
+    padding:40px;
+
+
+    width:100%;
+
+    max-width:500px;
+
+
+}
+
+
+
+.rsvp-box h2 {
+
+
+    text-align:center;
+
+    color:#d4af37;
+
+}
+
+
+
+.rsvp-box input,
+.rsvp-box select,
+.rsvp-box textarea {
+
+
+    width:100%;
+
+    margin:10px 0;
+
+    padding:12px;
+
+
+    background:#222;
+
+    color:white;
+
+
+    border:1px solid #555;
+
+
+}
+
+
+
+.rsvp-box button {
+
+
+    width:100%;
+
+    padding:15px;
+
+
+    background:#d4af37;
+
+    border:none;
+
+
+}
+
+
+
+.close {
+
+
+    float:right;
+
+    background:none;
+
+    color:#d4af37;
+
+    font-size:30px;
+
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:600px){
+
+
+.gold-border h1 {
+
+    font-size:40px;
+
+}
+
+
+.gold-border h2 {
+
+    font-size:55px;
+
+}
+
+
+.opening-screen h1 {
+
+    font-size:35px;
+
+}
+
+
+}
